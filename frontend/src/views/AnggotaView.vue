@@ -1,6 +1,6 @@
 <script setup>
 import { ref, onMounted } from 'vue';
-import api from '../services/api.js';
+ 
 
 const anggotaList = ref([]);
 const siswaList = ref([]);
